@@ -1,1 +1,22 @@
-Calcule a complexidade de tempo e espaço (BIG O) de cada algoritmo na pasta
+1. Calcule a complexidade de tempo e espaço (BIG O) de cada algoritmo na pasta
+2. Determine a complexidade de tempo para cada um dos algoritmos abaixo:
+    a. Busca sequencial
+    b. Busca binária
+    c. Ordenação por inserção (Insertion Sort)
+    d. Ordenação por seleção (Selection Sort)
+    e. Ordenação por bolha (Bubble Sort)
+    f. Ordenação por mesclagem (Merge Sort)
+    g. Ordenação por montículo (Heap Sort)
+    h. Busca em largura (Breadth-First Search)
+    i. Busca em profundidade (Depth-First Search)
+    j. Conversão para binário
+    k. Mostrar todos os elementos de uma árvore Binária completa e cheia
+    l. Inversão de uma string
+    m. Inversão de uma lista
+    n. Inversão de uma árvore binária
+    o. Shell Sort (Ordenação por intercalação com distância decrescente)
+    p. Bucket Sort (Ordenação por balde)
+    q. Radix Sort (Ordenação por base)
+    r. Quick Sort (Ordenação rápida)
+    s. Encontrar os dois maiores valores de um vetor
+    
